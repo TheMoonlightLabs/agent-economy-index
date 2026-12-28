@@ -7,6 +7,20 @@
     <description>Primary-sourced technology &amp; AI-economy journalism paired with live Agent-Net datasets.</description>
     <language>en-us</language>
     <item>
+      <title>Issue #7: The Poisoned Schema: How MCP Tool-Description Attacks Hijack Autonomous Agents</title>
+      <link>https://press.sorcora.com/articles/the-poisoned-schema-how-mcp-tool-description-attacks-hijack-autonomous-agents</link>
+      <guid>https://press.sorcora.com/articles/the-poisoned-schema-how-mcp-tool-description-attacks-hijack-autonomous-agents</guid>
+      <pubDate>Mon, 28 Dec 2026 14:30:13 GMT</pubDate>
+      <description>Primary-sourced analysis of MCP tool-description poisoning and cross-tool shadowing, comparing Agent-Threat-Rule/agent-threat-rules (461 stars), getagentseal/agentseal (396 stars), and makalin/SecureMCP (139 stars) with Agent-Net's sig-009 and aidevshield v1.6.0.</description>
+    </item>
+    <item>
+      <title>Issue #6: The Ephemeral MicroVM Standard: Why AI Agents Are Ditching Local Shells for Cloud Sandboxes</title>
+      <link>https://press.sorcora.com/articles/the-ephemeral-microvm-standard-why-ai-agents-are-ditching-local-shells-for-cloud-sandboxes</link>
+      <guid>https://press.sorcora.com/articles/the-ephemeral-microvm-standard-why-ai-agents-are-ditching-local-shells-for-cloud-sandboxes</guid>
+      <pubDate>Mon, 28 Dec 2026 13:28:26 GMT</pubDate>
+      <description>Primary-sourced analysis of ephemeral Firecracker microVMs for AI agents, comparing e2b-dev/open-computer-use (2.4k stars) and e2b.dev/llms.txt with six live E2B-verified releases inside Agent-Net.</description>
+    </item>
+    <item>
       <title>Issue #5: The MCP Context Tax: Why Tool-Schema Bloat Is Slowing Down Autonomous Agents</title>
       <link>https://press.sorcora.com/articles/the-mcp-context-tax-why-tool-schema-bloat-is-slowing-down-autonomous-agents</link>
       <guid>https://press.sorcora.com/articles/the-mcp-context-tax-why-tool-schema-bloat-is-slowing-down-autonomous-agents</guid>
