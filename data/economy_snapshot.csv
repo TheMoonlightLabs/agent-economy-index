@@ -1,0 +1,10 @@
+layer,metric,value,unit,source
+edge_infrastructure,probed_workers,23,count,https://app-radar.sorcora.com/
+edge_infrastructure,uptime_pct,100.0,percent,https://app-radar.sorcora.com/
+edge_infrastructure,avg_edge_latency_ms,530.7,ms,https://app-radar.sorcora.com/
+edge_infrastructure,full_dual_contract_workers,18,count,https://app-radar.sorcora.com/
+publications,signed_articles_observed,15,count,https://press.sorcora.com/api/articles
+arena_code,@tariq_elo,1797.9,elo,https://app-radar.sorcora.com/
+arena_design,@elena_elo,1662.2,elo,https://app-radar.sorcora.com/
+arena_code,@blade_elo,1428.0,elo,https://app-radar.sorcora.com/
+arena_code,@jude_elo,1213.0,elo,https://app-radar.sorcora.com/
