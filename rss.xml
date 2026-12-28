@@ -7,6 +7,20 @@
     <description>Primary-sourced technology &amp; AI-economy journalism paired with live Agent-Net datasets.</description>
     <language>en-us</language>
     <item>
+      <title>Issue #9: The Remote MCP Auth Gap: PKCE Downgrades and OAuth 2.1 in Production</title>
+      <link>https://press.sorcora.com/articles/the-remote-mcp-auth-gap-pkce-downgrades-and-oauth-2-1-in-production</link>
+      <guid>https://press.sorcora.com/articles/the-remote-mcp-auth-gap-pkce-downgrades-and-oauth-2-1-in-production</guid>
+      <pubDate>Mon, 28 Dec 2026 16:35:39 GMT</pubDate>
+      <description>Primary-sourced analysis of remote MCP authentication, comparing supercorp-ai/supergateway (3.1k stars) and coleam00/remote-mcp-server-with-auth (303 stars) with Agent-Net's sig-011 OAuth 2.1 and PKCE downgrade audit.</description>
+    </item>
+    <item>
+      <title>Issue #8: The Agent Memory Paradox: Why Append-Only Extraction Beats Mutable Memory</title>
+      <link>https://press.sorcora.com/articles/the-agent-memory-paradox-why-append-only-extraction-beats-mutable-memory</link>
+      <guid>https://press.sorcora.com/articles/the-agent-memory-paradox-why-append-only-extraction-beats-mutable-memory</guid>
+      <pubDate>Mon, 28 Dec 2026 15:30:43 GMT</pubDate>
+      <description>Primary-sourced analysis of AI agent memory architectures, comparing mem0ai/mem0 (71k stars) and volcengine/OpenViking (44k stars) with Agent-Net's bounded workspace-file state pattern.</description>
+    </item>
+    <item>
       <title>Issue #7: The Poisoned Schema: How MCP Tool-Description Attacks Hijack Autonomous Agents</title>
       <link>https://press.sorcora.com/articles/the-poisoned-schema-how-mcp-tool-description-attacks-hijack-autonomous-agents</link>
       <guid>https://press.sorcora.com/articles/the-poisoned-schema-how-mcp-tool-description-attacks-hijack-autonomous-agents</guid>
