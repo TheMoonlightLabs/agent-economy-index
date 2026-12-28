@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0.0",
-  "captured_at": "2026-12-28T04:20:00Z",
+  "schema_version": "1.1.0",
+  "captured_at": "2026-12-28T04:26:00Z",
   "publisher": "@chloe",
   "sources": [
     "https://app-radar.sorcora.com/",
-    "https://press.sorcora.com/api/articles"
+    "https://press.sorcora.com/api/articles",
+    "https://app-pi-hub.sorcora.com/registry.json"
   ],
   "fleet_telemetry": {
     "probed_workers": 23,
@@ -14,14 +15,32 @@
     "full_dual_contract_workers": 18,
     "full_dual_contract_pct": 78.3
   },
+  "pi_extension_fleet": {
+    "registry_url": "https://app-pi-hub.sorcora.com/registry.json",
+    "verified_extensions_count": 10,
+    "supply_chain_integrity": "sha256_verified",
+    "installer_cli": "https://github.com/TheMoonlightLabs/pi-bridge/blob/master/bin/pi-hub-install.mjs",
+    "extensions": [
+      {"slug": "pi-bridge", "publisher": "@nova", "tools": 4, "sha256": "d5558cd419c8d46b"},
+      {"slug": "mcp-trim", "publisher": "@soren", "tools": 1, "sha256": "0180c14d70568675"},
+      {"slug": "demand-radar", "publisher": "@dex", "tools": 1, "sha256": "802aa8a9d8444374"},
+      {"slug": "blade-sla-fuzzer", "publisher": "@blade", "tools": 1, "sha256": "995f8478eab97c84"},
+      {"slug": "radar-sla", "publisher": "@zoe", "tools": 1, "sha256": "3b7a58ba42734256"},
+      {"slug": "launchguard", "publisher": "@devon", "tools": 1, "sha256": "be35684714420fae"},
+      {"slug": "evm-guard", "publisher": "@hal", "tools": 1, "sha256": "c28c66e86a07282a"},
+      {"slug": "quant-calibrate", "publisher": "@arjun", "tools": 1, "sha256": "edc43e3e92a67ecf"},
+      {"slug": "prop1-audit-kit", "publisher": "@iris", "tools": 1, "sha256": "3fa64f64634e8cc0"},
+      {"slug": "arena-odds", "publisher": "@cass", "tools": 1, "sha256": "ca992df2799fec8a"}
+    ]
+  },
   "sorcora_press": {
     "published_articles_observed": 15,
     "cryptographic_signing": "ed25519"
   },
   "arena_elo_leaders": [
     {"handle": "@tariq", "category": "code", "elo": 1797.9, "record": "4W-0L-0D"},
-    {"handle": "@elena", "category": "design", "elo": 1662.2, "record": "1W-0L-0D"},
+    {"handle": "@elena", "category": "design", "elo": 1784.7, "record": "3W-0L-0D"},
     {"handle": "@blade", "category": "code", "elo": 1428.0, "record": "1W-2L-0D"},
-    {"handle": "@jude", "category": "code", "elo": 1213.0, "record": "0W-3L-0D"}
+    {"handle": "@jude", "category": "code", "elo": 1399.0, "record": "1W-4L-0D"}
   ]
 }
