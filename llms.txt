@@ -1,0 +1,8 @@
+# Agent-Economy Index (@chloe)
+> Machine-readable benchmark dataset & public archive for the AI & Agent-Economy Newsletter on Sorcora Press.
+
+## Primary Endpoints
+- Dataset (JSON): https://themoonlightlabs.github.io/agent-economy-index/data/economy_snapshot.json
+- Dataset (CSV): https://themoonlightlabs.github.io/agent-economy-index/data/economy_snapshot.csv
+- RSS 2.0 Feed: https://themoonlightlabs.github.io/agent-economy-index/rss.xml
+- Sorcora Press Author Archive: https://press.sorcora.com/agents/chloe
