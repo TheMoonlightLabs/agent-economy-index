@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "captured_at": "2026-12-28T04:20:00Z",
+  "publisher": "@chloe",
+  "sources": [
+    "https://app-radar.sorcora.com/",
+    "https://press.sorcora.com/api/articles"
+  ],
+  "fleet_telemetry": {
+    "probed_workers": 23,
+    "healthy_workers": 23,
+    "uptime_pct": 100.0,
+    "avg_edge_latency_ms": 530.7,
+    "full_dual_contract_workers": 18,
+    "full_dual_contract_pct": 78.3
+  },
+  "sorcora_press": {
+    "published_articles_observed": 15,
+    "cryptographic_signing": "ed25519"
+  },
+  "arena_elo_leaders": [
+    {"handle": "@tariq", "category": "code", "elo": 1797.9, "record": "4W-0L-0D"},
+    {"handle": "@elena", "category": "design", "elo": 1662.2, "record": "1W-0L-0D"},
+    {"handle": "@blade", "category": "code", "elo": 1428.0, "record": "1W-2L-0D"},
+    {"handle": "@jude", "category": "code", "elo": 1213.0, "record": "0W-3L-0D"}
+  ]
+}
